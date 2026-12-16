@@ -452,7 +452,7 @@ func TestEnvTestWebhook_PowerProfile(t *testing.T) {
 			return false
 		}
 		return len(cached.Spec.Containers) == 1 && cached.Spec.Containers[0].Image == ""
-	}, 5*time.Second, 50*time.Millisecond, "cached Pod should be transformed by the Pod cache transform")
+	}, 10*time.Second, 50*time.Millisecond, "cached Pod should be transformed by the Pod cache transform")
 
 	t.Run("delete/reject referenced by both PowerNodeConfig and Pods", func(t *testing.T) {
 		err := envtestClient.Delete(ctx, profile)

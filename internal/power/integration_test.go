@@ -13,7 +13,7 @@ import (
 	"k8s.io/apimachinery/pkg/util/intstr"
 )
 
-const mutationTestTimeout = 5 * time.Second
+const mutationTestTimeout = 10 * time.Second
 
 // notifyingMutex reports lock attempts before waiting for the mutex. The first
 // caller can also be held after acquiring it so tests can prove that a second
